@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment files (Very Important for Security)
+.env
+*.env.local
+
+# Build artifacts
+frontend/dist/
+backend/dist/
+
+# Editor / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Database specific (if local)
+backend/dev.db
+backend/dev.db-journal
+backend/prisma/migrations/
